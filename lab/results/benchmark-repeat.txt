@@ -1,0 +1,19 @@
+
+## Standard benchmark
+10 conversations / 101 training turns / 14 recall questions
+
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                3309 |                     14906 |                  0.000 |              0.000 |                       0 |             0 |
+| Advanced |                3534 |                     17743 |                  0.536 |              2.679 |                     109 |             0 |
+
+## Long-context stress benchmark
+1 conversations / 16 training turns / 3 recall questions
+
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2659 |                     22279 |                  0.000 |              0.000 |                       0 |             0 |
+| Advanced |                2985 |                      8352 |                  0.667 |              3.333 |                     359 |             8 |
+
+Quality = 5 × recall; averaged over recall responses. Token estimates include recall turns.
+Offline substring scoring does not measure semantic correctness or API billing.

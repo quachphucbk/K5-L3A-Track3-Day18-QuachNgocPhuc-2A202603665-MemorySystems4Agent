@@ -1,0 +1,4 @@
+Python: 3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]
+Platform: macOS-26.7.3-arm64-arm-64bit
+Base commit: fab9df1fdb1654067011e421e7fe56078792d5dc
+Source: uncommitted working tree; see source-sha256.txt
